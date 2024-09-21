@@ -139,6 +139,6 @@ float ABoss::TakeDamage(float DamageAmount, FDamageEvent const& DamageEvent, ACo
 	return DamageAmount;  // Return the amount of damage taken
 }
 
-This function makes sure that everytime the boss takes damage its health is reduced accordingly. 
+This function makes sure that every time the boss takes damage its health is reduced accordingly. 
 
-The next thing that I had to put together was having a playable character that would be able to deal damage to the boss. 
+The next thing that I had to put together was having a playable character that would be able to deal damage to the boss. I wanted to make sure this was only reliant on coding and I thought about using the existing template character to deal damage to the boss to make the process easier. At first I struggled to find the c++ file for this character and decided to research for ways on the internet to make this character deal damage to the boss using the character in the template.
