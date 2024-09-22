@@ -25,4 +25,4 @@ Once this was complied I headed to the bosses blueprint to call out the function
 
 ![VersionControl - Unreal Editor 22_09_2024 10_20_58 PM](https://github.com/user-attachments/assets/dbe4464d-ec44-4f5f-bea9-2920a073457e)
 
-Now that I know my phase system is setup i can move on to the behavior tree knowing that I can simply comeback to add more features and phases to make it entertaing.
+Now that I know my phase system is setup i can move on to the behavior tree knowing that I can simply comeback to add more features and phases to make it entertaining. One thing that I will have to consider is increasing the bosses health in order to make the engagement last longer with the player. Next week I will be focused on developing a behavior tree that will let the boss be flexible with its decsion making based on the order of sequences I have coded into it, in order to act based of the players actions towards them. 
