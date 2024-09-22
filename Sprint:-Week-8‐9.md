@@ -11,4 +11,18 @@ But there was an issue with unreal and it somehow managed to wipe both my player
 
 ![VersionControl - Unreal Editor 22_09_2024 8_37_37 PM](https://github.com/user-attachments/assets/8de3ba3f-2fba-44e1-86a6-444f48f729e3)
 
-At first it didn't work, but after getting assistance and feedback it was a minor mistake that I didn't apply to make the blueprint function entirely. After 
+At first it didn't work, but after getting assistance and feedback it was a minor mistake that I didn't apply to make the blueprint function entirely. The blueprint worked and we were able to deal damage to the boss, but it wasn't taking away the bosses health with the base attack that was applied, so in order for it to work I had to expose my takdamage function in the bosses scripts to unreal by using a macro which looked like this: 
+
+	// This function exposes itself to blueprints to be called out there
+	UFUNCTION(BlueprintCallable, Category = "BP_Boss")
+	void TriggerPhaseTwo();
+
+Once this was complied I headed to the bosses blueprint to call out the function in there and recomplied it. Everything worked from updating its current health to logging which phase its in and even the bosses size changed to a bigger size: 
+
+![VersionControl - Unreal Editor 22_09_2024 10_20_47 PM](https://github.com/user-attachments/assets/e21025c9-509e-4bee-9dbf-64ee51af76e3)
+
+![VersionControl - Unreal Editor 22_09_2024 10_20_53 PM](https://github.com/user-attachments/assets/b5b85415-7246-43e0-9365-4c1c502b8051)
+
+![VersionControl - Unreal Editor 22_09_2024 10_20_58 PM](https://github.com/user-attachments/assets/dbe4464d-ec44-4f5f-bea9-2920a073457e)
+
+Now that I know my phase system is setup i can move on to the behavior tree knowing that I can simply comeback to add more features and phases to make it entertaing.
